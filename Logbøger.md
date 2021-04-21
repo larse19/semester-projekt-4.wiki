@@ -1,3 +1,11 @@
+### TODO til d. 28/4/2021
+* Implementeret sit område fra sprint 1 backloggen
+
+## Referat 21/4/2021
+* Startet implementering af player og map
+* Færdiggjort design afsnit (i grove træk)
+* Lavet product backlog og sprint 1 backlog
+
 ### TODO til d. 21/4/2021
 * Kode: Anders - Myg og Emil
 * CBSE afsnit: Theis
