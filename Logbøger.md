@@ -1,3 +1,25 @@
+## Referat 19/05/2021
+Alt der er taget, skal vi huske at give credits for.
+- Fx: Det vi har taget fra Jan - referer til Jan, skriv inde i filen, at han er author.
+
+Forord - husk at tak Mads for hans sublime vejledning :-)
+
+Standardisere det  - Komponenters interconnection
+Brug events - Lav din egen eventtype
+Laver et venteobjekt som den sender ind i game
+Andre komponenter der "venter" på komponenter 
+- Kan nævne det i diskussion, lavere dependency depth mm. - men for sent at gå i gang med nu.
+LCHC
+
+Bombe og eksplosion giver god mening at de kender hinanden, men har player behov for at kende til bomben via eksplosionen? - inddirekte dependencies 
+Eksplosion og bombe - objekttype / entiteter, bombe der tjekker for entiteter.
+
+Brug energi på at få rundet det(spillet) af og skrevet rapporten 
+- Forståelse af, at vi ved det kunne være fedt at gå i forskellige retninger med selve udviklingen af spillet
+
+Feedback (2 arbejdsdage) sendes senest søndag aften 
+
+
 ## Jan - Final demo 19/05/2021
 Aflevering skal indeholde:
 - Rapport
