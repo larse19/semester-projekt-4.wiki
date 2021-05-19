@@ -1,3 +1,37 @@
+##Referat 28/4/2021
+Diagram eller model må aldrig stå alene
+Intro til diagram
+Vis diagram
+Forklar noget om diagram
+
+Kig på diagram igen, Common og core??
+Stop med Interconnection mellem så mange af vores komponenter 
+
+Hvis man fjerner bomb sprænger hele løsningen
+Ikke pointen at have så mange connections 
+Godt med sekvensdiagram, ser rigtigt ud (y) 
+
+I design skal vi "KUN" forklare hvorfor vi bruger OSGi
+Ikke beskiv netBeans i 4.6 medmindre vi vil beskrive begge frameworks og argurmentere for vores valg af OSGi 
+	- hold det skarpt 
+Diskussion af framework rykkes ned i diskussionsafsnit 
+Pas på med at tage for meget ind, bare for at tage det ind
+
+4.6 havde været vigtigt hvis det var kurset :DD
+
+4.7 
+Fint at beskrive hvad for en AI vi har, godt valg.
+
+Beskrive andre search algorithms? Måske bare beskrive den vi bruger mere i dybden
+Kan bruge begge to fx. - Test afsnit, teste de forskellige algoritmer op imod hinanden.
+
+AI algoritmer, begynde at snakke om de forskellige algoritmer, hvis vi laver to implementationer kan vi få lidt kød til 4.8 Data Structures 
+Passe på ikke at bruge for meget tid på det (4.7 & 4.8)
+
+Indbygget gogo shell i deres UI, ville være fedt hvis vi fik det med, men ikke noget vi SKAL lave. Vi skal selv prioritere vores features.
+
+Brug af microservices - kan bruge det, men hvis vi ikke forstår det 110% procent, kan det hurtigt blive noget bøvl. 
+
 ### TODO til d. 28/4/2021
 * Implementeret sit område fra sprint 1 backloggen
 
