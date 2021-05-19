@@ -1,3 +1,27 @@
+## Referat 12/05/2021
+
+Finde ud af debugger med pax - Hvornår tilføjer den de forskellige ting/elementer
+
+Bombs - spørg Jan til hjælp
+
+Evt. lave nyt bomb modul -træk gamle klasser over, generer ny POM fil.
+
+Implementeringsafsnit:
+
+Hold fokus på kravene
+Vælg features som er vigtige for spillet eller must.
+Skriv om AI
+
+Implementere og optimere det vi har tid til, ellers skal det på en to-do til senere.
+
+Hvis vi ikke når ting, vi har snakket om i design - husk at få det med i rapporten.
+
+Tests - Unit tests - Mockito
+
+Black box test AI - Skriver implementationsafsnittet ud fra dette - rød tråd mellem implementation og test
+Test på hvert enkelt krav, helst - hvis vi kan nå det.
+Stort test afsnit, meget ender som billag - vi ender bare med at referere til det, så pas på med at skriv for meget
+
 ## Referat 28/4/2021
 Diagram eller model må aldrig stå alene
 Intro til diagram
