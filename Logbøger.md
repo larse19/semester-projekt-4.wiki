@@ -1,3 +1,10 @@
+## Jan - Final demo
+Aflevering skal indeholde:
+- Rapport
+- Videodemo
+- Kildekode
+- Skal afleveres af én person, samlet som gruppe
+
 ## Referat 12/05/2021
 
 Finde ud af debugger med pax - Hvornår tilføjer den de forskellige ting/elementer
