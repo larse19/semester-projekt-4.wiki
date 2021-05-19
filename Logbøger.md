@@ -1,4 +1,4 @@
-## Jan - Final demo
+## Jan - Final demo 19/05/2021
 Aflevering skal indeholde:
 - Rapport
 - Videodemo
